@@ -1,0 +1,52 @@
+/* Custom Scrollbar for the Sidebar/Panels */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1; /* slate-300 */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8; /* slate-400 */
+}
+
+/* Sidebar Active Link Glow */
+.sidebar-link-active {
+  background: rgba(79, 70, 229, 0.1);
+  color: #6366f1;
+  border-right: 3px solid #6366f1;
+}
+
+/* Dashboard Stats Card Hover */
+.stats-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stats-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+/* Evaluation Form Radio Buttons Style */
+input[type="radio"]:checked + div {
+  animation: pulse-border 0.4s ease-out;
+}
+
+@keyframes pulse-border {
+  0% { box-shadow: 0 0 0 0 rgba(79, 70, 229, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(79, 70, 229, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(79, 70, 229, 0); }
+}
+
+/* Background patterns for login */
+.bg-mesh {
+  background-color: #f8fafc;
+  background-image: radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.1) 0, transparent 50%), 
+                    radial-gradient(at 100% 100%, rgba(168, 85, 247, 0.1) 0, transparent 50%);
+}
